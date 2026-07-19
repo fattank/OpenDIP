@@ -6,7 +6,7 @@
 
 **Open DIP data and evidence-grounded medical coding.**
 
-[OpenDIP 主站](https://opendip.com.cn) · [观看 20 秒演示](./media/opendip-semantic-grouping-20s-hq.mp4) · [了解开放内容](#开放内容)
+[OpenDIP 主站](https://opendip.com.cn) · [观看 20 秒演示](https://github.com/fattank/OpenDIP/raw/refs/heads/main/media/opendip-semantic-grouping-20s-hq.mp4) · [了解开放内容](#开放内容)
 
 </div>
 
@@ -24,11 +24,11 @@ OpenDIP 是一个面向 DIP/DRGs、医疗编码和病历质控的开放数据项
 
 <div align="center">
 
-<a href="./media/opendip-semantic-grouping-20s-hq.mp4">
+<a href="https://github.com/fattank/OpenDIP/raw/refs/heads/main/media/opendip-semantic-grouping-20s-hq.mp4">
   <img src="./media/opendip-semantic-grouping-20s.webp" width="100%" alt="OpenDIP 从病历证据到 M00.005 的语义分组演示">
 </a>
 
-**[▶ 点击观看 1280×720 高清 MP4](./media/opendip-semantic-grouping-20s-hq.mp4)**
+**[▶ 点击观看 1280×720 高清 MP4](https://github.com/fattank/OpenDIP/raw/refs/heads/main/media/opendip-semantic-grouping-20s-hq.mp4)**
 
 </div>
 
